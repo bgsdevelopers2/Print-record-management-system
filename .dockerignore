@@ -1,0 +1,5 @@
+.git
+.env
+*.md
+pbrms/database/pbrms_db.sql
+pbrms/database/pbrms_d1.sql

@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: prms-print-record-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: DB_DRIVER
+        value: d1
+      - key: CF_ACCOUNT_ID
+        value: f8fcd50e9943a75283fb7cd69d0b7c30
+      - key: CF_D1_DATABASE_ID
+        value: 488875fd-d88d-4a99-b8b4-a6540c6449d9
+      - key: CF_D1_DATABASE_NAME
+        value: prms
+      - key: CF_API_TOKEN
+        sync: false
